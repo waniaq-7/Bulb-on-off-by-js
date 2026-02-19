@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bub.css">
+</head>
+
+<body>
+    <!-- <div id="div1" style="background-color: brown;width: 150px;height: 200px;"></div>
+    <script>let box = document.getElementById("div1");
+        box.addEventListener('click', function () { box.style.backgroundColor = ("yellow") })
+   
+
+         //        on.addEventListener('click', funtion(), { on, img, scr: ("https://png.pngtree.com/png-vector/20241017/ourmid/pngtree-glowing-light-bulb-clipart-perfect-for-innovation-and-energy-designs-png-image_14107782.png") })
+        //   let on = document.getElementById("buon");
+        //         // funtion on(){ document.getElementsByClassName("buboff").scr = "https://png.pngtree.com/png-vector/20241017/ourmid/pngtree-glowing-light-bulb-clipart-perfect-for-innovation-and-energy-designs-png-image_14107782.png" }
+
+   </script> -->
+    <!-- //BULB// -->
+    <h1>Bulb ON/OFF System</h1>
+    <div><img class="bulb" src="bulb-off.png"> </div>
+    <button id="n" onclick="bulbon()">ON</button>
+    <button id="f" onclick="bulboff()">OFF</button>
+
+
+    <script>
+
+        function bulbon() {
+            document.getElementsByClassName("bulb")[0].src = "bulb-on.png";
+        }
+
+        let on = document.getElementById("n")
+        on.addEventListener("click", function () { on.style.color = "pink" })
+        function bulboff() {
+            document.getElementsByClassName("bulb")[0].src = "bulb-off.png";
+        }
+        let off = document.getElementById("f")
+        off.addEventListener("click", function () { off.style.color = "pink" })
+        // //ARRAY
+        // //MULTI DIMENSTIONAL
+        // arr = [1, 2, 3, 4, 5, 6, 7];
+        // console.log(arr[6]);
+        // document.write(arr[5])
+        // //SINGLE DIMENSTIONAL
+        // let arr2 = arr
+        // arr2[0] = 1;
+        // arr2[1] = 56;
+        // arr2[2] = 65;
+        // console.log(arr2[2])
+    </script>
+
+</body>
+
+</html>

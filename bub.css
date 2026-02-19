@@ -1,0 +1,31 @@
+.bulb {
+    margin: 50px;
+    height: 350px;
+    width: 500px;
+}
+
+button {
+    color: black;
+    height: 50px;
+    width: 50px;
+    padding: 10px;
+    margin: 100px;
+    background-color: gray;
+}
+
+button:hover {
+    color: yellow;
+    transform: scale(1.2);
+}
+
+div {
+    height: 400px;
+    width: 600px;
+
+}
+
+h1 {
+    margin-left: 50px;
+    color: gray;
+
+}
